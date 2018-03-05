@@ -26,24 +26,30 @@ status: 200 OK
 ```json
 {
     "code": 200,
-    "data": {
-        "2015_2": {
-            "subject": "8",
-            "credit": "24",
-            "gpa": "3.5"
-        },
-        "2015_1": {
-            "subject": "10",
-            "credit": "25",
-            "gpa": "3.58"
-        },
-        ...
-        "sum": {
+    "data": [
+        {
+            "year": 0,
+            "semester": 0,
             "subject": "52",
             "credit": "126.5",
             "gpa": "3.68"
         }
-    },
+        {
+            "year": 2015,
+            "semester": 1,
+            "subject": "8",
+            "credit": "24",
+            "gpa": "3.5"
+        },
+        ...
+        {
+            "year": 2017,
+            "semester": 1,
+            "subject": "10",
+            "credit": "25",
+            "gpa": "3.58"
+        },
+    ],
     "time": "2018-02-19T10:21:07Z",
     "msg": "Get Success"
 }
@@ -51,16 +57,16 @@ status: 200 OK
 
 | 参数名     | 描述  | 类型   |
 |------------|-------|--------|
-| `data.{year}_{semester}.subject`| 学期考试门数 | String |
-| `data.{year}_{semester}.credit` | 学期获得的总学分 | String |
-| `data.{year}_{semester}.gpa`    | 学期平均绩点  | String |
-| `data.sum.subject` | 总门数 | String |
-| `data.sum.credit`        | 总学分 | String |
-| `data.sum.gpa`        | 平均绩点 | String |
+| `data[i].year`| 学年 | Number |
+| `data[i].semester`| 学期 | Number |
+| `data[i].subject`| 学期考试门数 | String |
+| `data[i].credit` | 学期获得的总学分 | String |
+| `data[i].gpa`    | 学期平均绩点  | String |
 
 #### Note
 
-`data` 中的学期数据是乱序的 
+- `data` 数据按学年学期顺序排列，从早到晚
+- `data[0]` 中的 `year` 和 `semester` 均为 0，此为所有学期统计数据
 
 
 
