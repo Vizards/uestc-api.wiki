@@ -87,6 +87,11 @@
 | createdAt | Date    | 数据创建时间             |
 | updatedAt | Date    | 数据更新时间             |
 
+## 其他注意事项
+
+- LeanCloud 默认的 [中国华北节点] 在移动/铁通/网通/广电等网络下可能出现 CONNECTION RESET 的问题，如果测试时出现此情况，请更换至 [中国华东节点]，详见 [LeanCloud 华北节点 API 域名近日出现间歇性解析失败的说明 - LeanCloud 社区](https://forum.leancloud.cn/t/leancloud-api/16234)
+
+- 处于 `dev` 分支的代码目前处于活跃更新中，有些更新可能更改默认的 API 请求行为，请留意
 
 ## 部分依赖框架/库
 
