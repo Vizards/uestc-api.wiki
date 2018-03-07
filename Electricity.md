@@ -23,7 +23,7 @@ POST /api/xifu/electricity
 
 ```js
 {
-    "room": "YOUR_ROOM_ID",
+    "room": "YOUR_ROOM_ID", // YOUR_ROOM_ID 可以为空，为空时默认使用喜付 APP 内绑定的房间号
 }
 ```
 
