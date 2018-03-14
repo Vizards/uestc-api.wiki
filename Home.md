@@ -4,7 +4,7 @@
 
 1. 应用基于 [Egg.js](https://eggjs.org) 框架开发，Node 版本应高于 v8.0.0
 
-2. 迫于生计，线上数据库使用 [LeanCloud](https://leancloud.cn) 开发版，请求额度 3 万次每天，测试 API 时，请尽量不要通过请求线上服务器来进行测试，在本地搭建自己的服务端，感谢配合🙏🏻
+2. 数据库已经从 LeanCloud 换成 Mongodb，本地开发时需要自行安装，默认使用的 Database 名称是 `uestc`，可在 `config.default.js` 文件中修改 Mongodb 的配置
 
 3. 服务端已经集成极光推送，但在无客户端集成情况下无法进行订阅推送和取消订阅推送事件的测试。详见：[订阅推送](https://github.com/Vizards/uestc-api/wiki/Subscribe)
 
