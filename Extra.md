@@ -12,7 +12,7 @@
 GET /api/extra/traffic 
 ```
 
-直接获取自 [校车 396 路 通勤车时刻表 - 新生专区 -  清水河畔－电子科技大学官方论坛](http://www.uestc.edu.cn/bus)
+直接获取自 [校车 396 路 通勤车时刻表 - 新生专区 -  清水河畔－电子科技大学官方论坛](http://bbs.uestc.edu.cn/bus)
 
 外挂了一个 CSS 文件，方便移动设备浏览
 
