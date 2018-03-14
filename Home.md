@@ -4,7 +4,7 @@
 
 1. 应用基于 [Egg.js](https://eggjs.org) 框架开发，Node 版本应高于 v8.0.0
 
-2. 数据库已经从 LeanCloud 换成 Mongodb，本地开发时需要自行安装，默认使用的 Database 名称是 `uestc`，可在 `config.default.js` 文件中修改 Mongodb 的配置
+2. 数据库已经从 LeanCloud 换成 MongoDB，本地开发时需要自行安装，默认使用的 Database 名称是 `uestc`，可在 `config.default.js` 文件中修改 MongoDB 的配置
 
 3. 服务端已经集成极光推送，但在无客户端集成情况下无法进行订阅推送和取消订阅推送事件的测试。详见：[订阅推送](https://github.com/Vizards/uestc-api/wiki/Subscribe)
 
@@ -63,15 +63,11 @@
 
 1. 原则上不在数据库中保存非必要的有关用户隐私的数据，如课程、成绩、一卡通等信息，将缓存功能交给客户端
 
-2. 方便起见直接使用了 LeanCloud 提供的 _User 表鉴权功能
-
 #### _User 用户表
 
 | 字段         | 类型   | 说明                                                      |
 |--------------|--------|-----------------------------------------------------------|
-| objectId     | String | LeanCloud 数据唯一标识码                                  |
 | username     | String | 学号                                                      |
-| password     | String | 密码，由 LeanCloud 进行了加密，无法查看和编辑，仅用于鉴权 |
 | finalCookies | String | 教务系统 Cookies                                          |
 | createdAt    | Date   | 数据创建时间                                              |
 | updatedAt    | Date   | 数据更新时间                                              |
@@ -80,16 +76,12 @@
 
 | 字段      | 类型    | 说明                     |
 |-----------|---------|--------------------------|
-| objectId  | String  | LeanCloud 数据唯一标识码 |
 | username  | String  | 学号                     |
-| dependent | Pointer | 与 _User 表的关联指针    |
 | sid       | String  | 喜付 Cookies             |
 | createdAt | Date    | 数据创建时间             |
 | updatedAt | Date    | 数据更新时间             |
 
 ## 其他注意事项
-
-- LeanCloud 默认的 [中国华北节点] 在移动/铁通/网通/广电等网络下可能出现 CONNECTION RESET 的问题，如果测试时出现此情况，请更换至 [中国华东节点]，详见 [LeanCloud 华北节点 API 域名近日出现间歇性解析失败的说明 - LeanCloud 社区](https://forum.leancloud.cn/t/leancloud-api/16234)
 
 - 处于 `dev` 分支的代码目前处于活跃更新中，有些更新可能更改默认的 API 请求行为，请留意
 
