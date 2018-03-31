@@ -57,10 +57,36 @@ GET /api/extra/news
 
 访问后将 302 至 http://wx.jwc.uestc.edu.cn/wx/SchAbout!findNewsInfo.action?partId=40
 
-### 空闲教室
+### 空闲教室查询
 
 ```
 GET /api/extra/room
 ```
 
-访问后将 302 至 http://wx.jwc.uestc.edu.cn/wx/SchAbout!toClassroom.action
+访问后将 302 至 https://jwc.uestc.ga/wx/SchAbout!toClassroom.action
+
+### 当日课程查询
+
+```
+GET /api/extra/today-course
+```
+
+访问后将 302 至 https://jwc.uestc.ga/wx/CourseAbout!toTodayCourse.action
+
+### 全校课程查询
+
+```
+GET /api/extra/search-course
+```
+
+访问后将 302 至 https://jwc.uestc.ga/wx/CourseAbout!toSearchCourse.action
+
+### 教师信息查询
+
+```
+GET /api/extra/search-teacher
+```
+
+访问后将 302 至 https://jwc.uestc.ga/wx/SchAbout!toSearchTeach.action
+
+
