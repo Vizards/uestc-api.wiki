@@ -17,30 +17,50 @@ GET /api/extra/traffic
 外挂了一个 CSS 文件，方便移动设备浏览
 
 
-### 教务处学生通知
+### 教务处常用信息
 
 ```
-GET /api/extra/notification
+GET /api/extra/info
 ```
 
-访问后将 302 至 [http://wx.jwc.uestc.edu.cn/wx/SchAbout!findNewsInfo.action?partId=37,62,4028811d56bccc720156bcf9a16f0004,4028811d5688c21501568db010930007](http://wx.jwc.uestc.edu.cn/wx/SchAbout!findNewsInfo.action?partId=37,62,4028811d56bccc720156bcf9a16f0004,4028811d5688c21501568db010930007)
+访问后将 302 至 http://wx.jwc.uestc.edu.cn/wx/toIndex.action
 
-### 学校联系方式
-
-```
-GET /api/extra/contact
-```
-
-访问后将 302 至 [http://wx.jwc.uestc.edu.cn/wx/SchAbout!findWxInfo.action?t=104](http://wx.jwc.uestc.edu.cn/wx/SchAbout!findWxInfo.action?t=104)
-
-### 学院信息
+### 教务处教学管理公告
 
 ```
-GET /api/extra/dept
+GET /api/extra/stu
 ```
 
-访问后将 302 至 [http://wx.jwc.uestc.edu.cn/wx/SchAbout!getWxInfo.action?t=103](http://wx.jwc.uestc.edu.cn/wx/SchAbout!getWxInfo.action?t=103)
+访问后将 302 至 http://wx.jwc.uestc.edu.cn/wx/SchAbout!findNewsInfo.action?partId=37,62,4028811d56bccc720156bcf9a16f0004,4028811d5688c21501568db010930007
 
+### 教务处教研教改公告
 
+```
+GET /api/extra/edu
+```
 
+访问后将 302 至 http://wx.jwc.uestc.edu.cn/wx/SchAbout!findNewsInfo.action?partId=4028811d54f83c720154ff69e1890002,39
 
+### 教务处实践交流公告
+
+```
+GET /api/extra/communication
+```
+
+访问后将 302 至 http://wx.jwc.uestc.edu.cn/wx/SchAbout!findNewsInfo.action?partId=38,4028811d5688c21501568daf83b20006
+
+### 教务处教学新闻
+
+```
+GET /api/extra/news
+```
+
+访问后将 302 至 http://wx.jwc.uestc.edu.cn/wx/SchAbout!findNewsInfo.action?partId=40
+
+### 空闲教室
+
+```
+GET /api/extra/room
+```
+
+访问后将 302 至 http://wx.jwc.uestc.edu.cn/wx/SchAbout!toClassroom.action
