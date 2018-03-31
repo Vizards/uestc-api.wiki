@@ -1,6 +1,6 @@
 # 其他
 
-`/api/extra/` 的 4 个 API 目前都考虑作为应用内 webview 提供给客户端，都无需鉴权，直接请求即可。
+`/api/extra/` 的 10 个 API 目前都 302 跳转到响应的网页，考虑应当作为应用内 webview 提供给客户端，都无需鉴权，直接请求即可。
 
 如果您有兴趣提供相同功能的数据接口，欢迎 [Pull Request](https://github.com/Vizards/uestc-api/pull)
 
