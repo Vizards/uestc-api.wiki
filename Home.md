@@ -29,9 +29,16 @@
 | `POST /api/xifu/subscribe`    | 订阅一卡通或电费余额预警推送                                                             | YES                       | `application/json` |  [订阅](https://github.com/Vizards/uestc-api/wiki/Subscribe)    |
 | `POST /api/xifu/unsubscribe`  | 取消订阅订阅一卡通或电费余额预警推送                                                     | YES                       | `application/json` |  [退订](https://github.com/Vizards/uestc-api/wiki/Unsubscribe)    |
 | `GET /api/extra/traffic`      | 修改后的 `http://bbs.uestc.edu.cn/bus` 页面，使之适合手机访问                            | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)   |
-| `GET /api/extra/notification` | 302 至教务处学生通知（手机页面）                                                                           | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
-| `GET /api/extra/contact`      | 302 至学校各部门<br>信息、负责人、联系方式（手机页面）                                                        | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
-| `GET /api/extra/dept`         | 302 至学院信息（手机页面）                                                                                 | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
+| `GET /api/extra/info` | 302 至教务处常用信息（手机页面）                                                                           | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
+| `GET /api/extra/stu`      | 302 至教务处教学管理公告（手机页面）                                                        | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
+| `GET /api/extra/edu`         | 302 至教务处教研教改公告（手机页面）                                                                                 | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
+| `GET /api/extra/communication`         | 302 至教务处实践交流公告（手机页面）                                                                                 | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
+| `GET /api/extra/news`         | 302 至教务处教学新闻（手机页面）                                                                                 | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
+| `GET /api/extra/room`         | 302 至空闲教室查询（手机页面）                                                                                 | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
+| `GET /api/extra/today-course`         | 302 至当日课程查询（手机页面）                                                                                 | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
+| `GET /api/extra/search-course`         | 302 至全校课程查询（手机页面）                                                                                 | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
+| `GET /api/extra/search-teacher`         | 302 至教师信息查询（手机页面）                                                                                 | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
+
 
 ## 响应格式
 
