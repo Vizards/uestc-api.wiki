@@ -20,6 +20,7 @@
 | `POST /api/user/course`       | 按学年学期获取用户课程表                                                                 | YES                       | `application/json` |  [课程](https://github.com/Vizards/uestc-api/wiki/Course)    |
 | `POST /api/user/exam`         | 按学年学期获取用户考试安排数据                                                           | YES                       | `application/json` |  [考试](https://github.com/Vizards/uestc-api/wiki/Exam)    |
 | `POST /api/user/grade`        | 按学年学期获取用户成绩数据                                                               | YES                       | `application/json` |   [成绩](https://github.com/Vizards/uestc-api/wiki/Grade)   |
+| `POST /api/user/usualGrade`        | 按学年学期获取用户平时成绩数据                                                               | YES                       | `application/json` |   [平时成绩](https://github.com/Vizards/uestc-api/wiki/UsualGrade)   |
 | `GET /api/user/grade`         | 获取用户所有学期成绩数据                                                                 | YES                       | `application/json` |   [所有成绩](https://github.com/Vizards/uestc-api/wiki/AllGrade)   |
 | `GET /api/user/gpa`           | 获取用户所有学期绩点（GPA）数据                                                          | YES                       | `application/json` |   [绩点](https://github.com/Vizards/uestc-api/wiki/GPA)   |
 | `POST /api/xifu/bind`         | 登录喜付账户，将喜付账户与学号绑定                                                       | YES                       | `application/json` |  [绑定喜付账户](https://github.com/Vizards/uestc-api/wiki/Bind)    |
