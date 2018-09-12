@@ -6,8 +6,6 @@
 
 2. 由于测试期间发现请求量很大，5 个用户的月平均请求就已经达到 3.5k 次，迫于生计，数据库已经从 LeanCloud 换成 MongoDB，本地开发时需要自行安装，默认使用的 Database 名称是 `uestc`，可在 `config.default.js` 文件中修改 MongoDB 的配置
 
-3. 服务端已经集成极光推送，但在无客户端集成情况下无法进行订阅推送和取消订阅推送事件的测试。详见：[订阅推送](https://github.com/Vizards/uestc-api/wiki/Subscribe)
-
 ## API 列表
 
 为保证数据安全，建议线上 API 仅接受 HTTPS 请求
@@ -27,8 +25,6 @@
 | `GET /api/xifu/ecard`         | 获取一卡通信息（余额，是否有效等）                                                       | YES                       | `application/json` |  [一卡通](https://github.com/Vizards/uestc-api/wiki/Ecard)    |
 | `GET /api/xifu/bill`          | 获取喜付最近 30 天消费账单<br>（仅一卡通消费明细，电费账单无法获取）                         | YES                       | `application/json` |   [账单](https://github.com/Vizards/uestc-api/wiki/Bill)   |
 | `POST /api/xifu/electricity`  | 按房间号获取电费信息                                                                     | YES                       | `application/json` |  [电费](https://github.com/Vizards/uestc-api/wiki/Electricity)    |
-| `POST /api/xifu/subscribe`    | 订阅一卡通或电费余额预警推送                                                             | YES                       | `application/json` |  [订阅](https://github.com/Vizards/uestc-api/wiki/Subscribe)    |
-| `POST /api/xifu/unsubscribe`  | 取消订阅订阅一卡通或电费余额预警推送                                                     | YES                       | `application/json` |  [退订](https://github.com/Vizards/uestc-api/wiki/Unsubscribe)    |
 | `GET /api/extra/traffic`      | 修改后的 `http://bbs.uestc.edu.cn/bus` 页面，使之适合手机访问                            | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)   |
 | `GET /api/extra/info` | 302 至教务处常用信息（手机页面）                                                                           | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
 | `GET /api/extra/stu`      | 302 至教务处教学管理公告（手机页面）                                                        | NO                        | `text/html`        |   [其他](https://github.com/Vizards/uestc-api/wiki/Extra)    |
@@ -101,16 +97,12 @@
 
 1. [Egg.js](https://eggjs.org)
 
-2. [极光推送 NodeJS SDK](https://github.com/jpush/jpush-api-nodejs-client)
+2. [cheerio](https://github.com/cheeriojs/cheerio)
 
-3. [cheerio](https://github.com/cheeriojs/cheerio)
+3. [moment](https://momentjs.cn)
 
-4. [node-crontab](https://github.com/dachev/node-crontab)
+4. [request-promise-native](https://github.com/request/request-promise-native)
 
-5. [moment](https://momentjs.cn)
-
-6. [request-promise-native](https://github.com/request/request-promise-native)
-
-7. [underscore](http://underscorejs.org)
+5. [underscore](http://underscorejs.org)
 
 > 对于 Egg 框架中没有详细说明的内容，可以在 [Egg.js 官网](https://eggjs.org) 查阅
