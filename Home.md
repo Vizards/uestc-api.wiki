@@ -75,6 +75,7 @@
 |--------------|--------|-----------------------------------------------------------|
 | username     | String | 学号                                                      |
 | finalCookies | String | 教务系统 Cookies                                          |
+| avatar       | String | 头像 URL                                                 |
 | createdAt    | Date   | 数据创建时间                                              |
 | updatedAt    | Date   | 数据更新时间                                              |
 
