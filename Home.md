@@ -15,6 +15,7 @@
 | `POST /api/user/login`| 使用学号、密码登录统一身份认证系统| NO                        | `application/json` |  [登录](https://github.com/Vizards/uestc-api/wiki/Login)    |
 | `POST /api/user/exit`         | 退出登录                                                                                 | YES                       | `application/json` |   [退出登录](https://github.com/Vizards/uestc-api/wiki/Exit)   |
 | `POST /api/user/delete`       | 删除账号信息，停止服务 | NO                       | `application/json` |   [删除账户](https://github.com/Vizards/uestc-api/wiki/Delete)   |
+| `GET /api/user/profile`       | 获取个人信息 | YES | `application/json` | [个人信息](https://github.com/Vizards/uestc-api/wiki/Profile) |
 | `POST /api/user/course`       | 按学年学期获取用户课程表                                                                 | YES                       | `application/json` |  [课程](https://github.com/Vizards/uestc-api/wiki/Course)    |
 | `POST /api/user/exam`         | 按学年学期获取用户考试安排数据                                                           | YES                       | `application/json` |  [考试](https://github.com/Vizards/uestc-api/wiki/Exam)    |
 | `POST /api/user/grade`        | 按学年学期获取用户成绩数据                                                               | YES                       | `application/json` |   [成绩](https://github.com/Vizards/uestc-api/wiki/Grade)   |
