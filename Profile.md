@@ -1,4 +1,4 @@
-# 个人信息
+# 获取个人信息
 
 > 获取教务系统学籍信息、头像
 
@@ -27,6 +27,9 @@ status: 200 OK
 {
     "code": 200,
     "data": {
+        "avatarUrl": "https://uestc.ga/avatar.jpg",
+        "nickName": "Vizards",
+        "bio": "Simple Young & Naive"
         "stuID": "2019000008006",
         "stuName": "张三",
         "enName": "Zhang San",
@@ -58,6 +61,9 @@ status: 200 OK
 
 | 参数名     | 描述  | 类型   |
 |------------|-------|--------|
+| `avatarUrl` | 头像图片文件 URL，未设置则无此参数 | String |
+| `nickName` | 昵称，未设置则无此参数 | String |
+| `bio` | 签名/一句话描述，未设置则无此参数 | String |
 | `stuID`       | 学号 | String |
 | `stuName` | 姓名 | String |
 | `enName`       | 英文名  | String |
@@ -80,4 +86,3 @@ status: 200 OK
 | `atSchool`        | 是否在校 | String |
 | `class`        | 行政班级 | String |
 | `campus`        | 所属校区 | String |
-| `avatar`        | 头像图片文件的 URL | String |
