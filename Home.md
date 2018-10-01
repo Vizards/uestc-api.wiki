@@ -16,6 +16,7 @@
 | `POST /api/user/exit`         | 退出登录                                                                                 | YES                       | `application/json` |   [退出登录](https://github.com/Vizards/uestc-api/wiki/Exit)   |
 | `POST /api/user/delete`       | 删除账号信息，停止服务 | NO                       | `application/json` |   [删除账户](https://github.com/Vizards/uestc-api/wiki/Delete)   |
 | `GET /api/user/profile`       | 获取个人信息 | YES | `application/json` | [个人信息](https://github.com/Vizards/uestc-api/wiki/Profile) |
+| `POST /api/user/profile`      | 设置账户信息 | YES | `application/json` | [设置个人信息](https://github.com/Vizards/uestc-api/wiki/Set-Profile) |
 | `POST /api/user/course`       | 按学年学期获取用户课程表                                                                 | YES                       | `application/json` |  [课程](https://github.com/Vizards/uestc-api/wiki/Course)    |
 | `POST /api/user/exam`         | 按学年学期获取用户考试安排数据                                                           | YES                       | `application/json` |  [考试](https://github.com/Vizards/uestc-api/wiki/Exam)    |
 | `POST /api/user/grade`        | 按学年学期获取用户成绩数据                                                               | YES                       | `application/json` |   [成绩](https://github.com/Vizards/uestc-api/wiki/Grade)   |
@@ -76,7 +77,9 @@
 |--------------|--------|-----------------------------------------------------------|
 | username     | String | 学号                                                      |
 | finalCookies | String | 教务系统 Cookies                                          |
-| avatar       | String | 头像 URL                                                 |
+| avatarUrl    | String | 头像 URL                                                 |
+| nickName     | String | 昵称                                                     |
+| bio          | String | 签名/一句话说明                                            |
 | createdAt    | Date   | 数据创建时间                                              |
 | updatedAt    | Date   | 数据更新时间                                              |
 
