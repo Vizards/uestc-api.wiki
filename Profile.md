@@ -29,7 +29,7 @@ status: 200 OK
     "data": {
         "avatarUrl": "https://uestc.ga/avatar.jpg",
         "nickName": "Vizards",
-        "bio": "Simple Young & Naive"
+        "bio": "Simple Young & Naive",
         "stuID": "2019000008006",
         "stuName": "张三",
         "enName": "Zhang San",
