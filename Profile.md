@@ -1,6 +1,6 @@
 # 获取个人信息
 
-> 获取教务系统学籍信息、头像
+> 获取教务系统学籍信息、头像、昵称、个性签名
 
 通过解析 [http://eams.uestc.edu.cn/eams/stdDetail.action](http://eams.uestc.edu.cn/eams/stdDetail.action) 获取个人信息
 
