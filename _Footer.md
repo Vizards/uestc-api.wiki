@@ -1,4 +1,4 @@
-<center><b>公共 API 服务即将暂停</b></center>
+### 声明
 
 UESTC-API 将逐步取消提供公共 API 服务器，请不要使用 https://uestc.ml 等域名作为您生产环境的 API URL
 
